@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-02T21:13:14.754Z",
+  "slug": "makeupandbeauty",
+  "name": "Pauline Mason Makeup & Beauty",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Beauty salons & nails",
+    "niche": "beauty salons & nails",
+    "group": "Beauty & wellness"
+  },
+  "contact": {
+    "phone": "+64211636529",
+    "email": "Pauline@MakeUpAndBeauty.co.nz",
+    "address": "28 St Martins Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/120468151367943"
+  },
+  "about": {
+    "overview": "If you have a special occasion planned, it would be Pauline's pleasure to help you make your day a success."
+  },
+  "before": {
+    "url": "https://www.makeupandbeauty.co.nz/",
+    "domain": "makeupandbeauty.co.nz",
+    "finalUrl": "https://www.makeupandbeauty.co.nz/",
+    "title": "Pauline Mason – Make-up and Beauty",
+    "pages": 14,
+    "score": 76,
+    "assessedAt": "2026-12-02T09:04:47.026Z",
+    "issues": [
+      {
+        "id": "no-viewport",
+        "title": "Not mobile-friendly",
+        "evidence": "The page has no responsive viewport tag, so phones show a shrunken desktop layout."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "broken-links",
+        "title": "Broken links",
+        "evidence": "1 of 8 checked links fail, e.g. https://www.makeupandbeauty.co.nz/bookings.php."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "15 of 16 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/pauline-mason-makeup-beauty/",
+    "repoUrl": "https://github.com/tova-studio/pauline-mason-makeup-beauty",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-02T21:13:14.754Z"
+  }
+}
